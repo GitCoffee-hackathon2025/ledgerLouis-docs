@@ -20,8 +20,9 @@ Equipe:
 Links do projeto:
 <!-- (*Coloque aqui os links para a documentação do projeto e os repositórios e plubicação do backend e frontend.*) -->
 -   [Documentação (esse documento)](https://github.com/GitCoffee-hackathon2025/ledgerLouis-docs)
--   Frontend: [Repositório](https://github.com/GitCoffee-hackathon2025/ledgerLouis-frontend) -> [Deploy](https://ledgerlouis.vercel.app/)
+-   Frontend: [Repositório](https://github.com/GitCoffee-hackathon2025/ledgerLouis-frontend) -> [Deploy](https://ledgerlouis.vercel.app/) 
 -   Backend: [Repositório](https://github.com/GitCoffee-hackathon2025/ledgerLouis-backend) -> [Deploy](https://back.class.fabricadesoftware.ifc.edu.br/)
+-   Test Alternativo: [test](https://fontledger.vercel.app)
 ---
 
 # Introdução

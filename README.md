@@ -23,6 +23,11 @@ Links do projeto:
 -   Frontend: [Repositório](https://github.com/GitCoffee-hackathon2025/ledgerLouis-frontend) -> [Deploy](https://ledgerlouis.vercel.app/) 
 -   Backend: [Repositório](https://github.com/GitCoffee-hackathon2025/ledgerLouis-backend) -> [Deploy](https://back.class.fabricadesoftware.ifc.edu.br/)
 -   Test Alternativo: [test](https://fontledger.vercel.app) [2](https://frontend-ledger-two.vercel.app)
+
+Usuários de teste:
+- **E-mail:** teste.ledger@example.com **Senha:** Teste12345
+- **E-mail:** rafael.lima@example.com **Senha:** Rafael12345
+
 ---
 
 # Introdução
